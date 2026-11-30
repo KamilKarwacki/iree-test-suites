@@ -3,6 +3,7 @@
   "compiler_flags": [
       "--iree-hal-target-device=hip",
       "--iree-rocm-target=gfx1201",
+      "--iree-codegen-llvmgpu-igemm-pad-convolution=false",
       "--iree-opt-const-eval=false",
       "--iree-opt-level=O3",
       "--iree-dispatch-creation-enable-fuse-horizontal-contractions=true",
